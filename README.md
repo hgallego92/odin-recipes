@@ -1,1 +1,1 @@
-# odin-recipes
+This project allows me to practice HTML by bulding sites for recipes.
